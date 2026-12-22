@@ -1,34 +1,40 @@
-# University Schedule Management
+# Gestion des emplois du temps universitaires
 
-## 📌 Description
-Une plateforme web pour la gestion des emplois du temps d'une université.  
-Le système permet aux administrateurs de créer, modifier et attribuer des emplois du temps aux enseignants. Les enseignants peuvent accéder à leur tableau de bord pour consulter leurs horaires.
+Application web de planification universitaire permettant de structurer les horaires de cours et les ressources pédagogiques.
 
----
+## Fonctionnalités
+- Gestion des spécialités, enseignants et matières.
+- Création et gestion des emplois du temps et des séances.
+- Consultation des horaires et espace enseignant.
+- Gestion des messages de contact.
 
-## ✨ Fonctionnalités
+## Technologies
+PHP 8.1+ · Laravel 10 · MySQL · Blade · Vite.
 
-### Côté Administrateur
-- Création, modification et suppression des emplois du temps.  
-- Attribution d’un emploi du temps à un enseignant pré-enregistré.  
-- Visualisation globale des emplois du temps par classe ou enseignant.  
+## Installation locale
+Prérequis : PHP, Composer, Node.js/npm et MySQL.
 
-### Côté Enseignant
-- Tableau de bord personnel pour consulter ses horaires.  
-- Accès sécurisé avec authentification.  
+```bash
+git clone https://github.com/ahmedtaleb62/university-schedule-management.git
+cd university-schedule-management
+composer install
+cp .env.example .env
+php artisan key:generate
+npm install
+npm run build
+```
 
----
+Configurer la connexion à une base MySQL de développement dans `.env`, examiner les migrations puis exécuter :
 
-## 🛠️ Technologies utilisées
-- **Backend :** Laravel  
-- **Frontend :** Blade + Bootstrap / TailwindCSS  
-- **Base de données :** MySQL  
-- **Authentification :** Laravel Breeze / Jetstream  
+```bash
+php artisan migrate
+php artisan serve
+```
 
----
+## Structure
+- `app/` : modèles, contrôleurs et logique applicative.
+- `routes/` : routes de l’application.
+- `resources/` : vues et ressources frontend.
+- `database/` : migrations et données de développement.
 
-## 🚀 Installation
-1. Cloner le projet :
-   ```bash
-   git clone https://github.com/votre-compte/university-schedule-management.git
-   cd university-schedule-management
+Vérifier la configuration et les parcours applicatifs dans votre environnement avant un déploiement.
